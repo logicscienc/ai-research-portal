@@ -2,7 +2,7 @@ import axios from "axios";
 
 // Create axios instance
 const api = axios.create({
-  baseURL: "http://localhost:5000/api",
+  baseURL: "https://ai-research-portal.onrender.com/api",
 });
 
 // Function to call analyze endpoint
@@ -18,3 +18,4 @@ export const analyzeDocument = async (file) => {
 
   return response.data;
 };
+
